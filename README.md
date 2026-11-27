@@ -5,6 +5,8 @@
 This is the official repository for the paper
 [LoRA-TSD: Tangent-Space Spectral Descent for LoRA via Muon-Style Updates](https://arxiv.org/abs/2609.02734).
 
+Accepted as a poster at [OPT 2026: Optimization for Machine Learning](https://neurips.cc/virtual/2026/loc/sydney/161538), a NeurIPS 2026 workshop.
+
 This package contains LoRA-TSD, the comparison optimizers used in the paper,
 and the scripts needed to reproduce the main experiments and ablations. Models
 and datasets are loaded from Hugging Face. Results are written to local JSON
