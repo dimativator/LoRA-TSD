@@ -1,0 +1,461 @@
+{
+  "description": "Recovered October 2026 experiment sources; packaging hashes are recorded at publication.",
+  "files": [
+    {
+      "file": "experiments/runtime/args_parser.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "c1a29e273014dd1f4b194e71065faf13c176fd0e89535e84d4f257fb51822a1d",
+      "packaged_sha256": "c1a29e273014dd1f4b194e71065faf13c176fd0e89535e84d4f257fb51822a1d"
+    },
+    {
+      "file": "experiments/runtime/main.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "17f7167a1c13dd41c57567ec53a67d8c62398e946b9e5b11091b91251486b71f",
+      "packaged_sha256": "17f7167a1c13dd41c57567ec53a67d8c62398e946b9e5b11091b91251486b71f"
+    },
+    {
+      "file": "experiments/runtime/models/model_fabric.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "db0826aaad47eec120da4344412fc7f19ba77484ce6449f975266356b9394c9e",
+      "packaged_sha256": "db0826aaad47eec120da4344412fc7f19ba77484ce6449f975266356b9394c9e"
+    },
+    {
+      "file": "experiments/runtime/models/__init__.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "c9a7644ce75d8d6d105b4035a253d6a695429e6f9bef02e7cf67e198af319255",
+      "packaged_sha256": "c9a7644ce75d8d6d105b4035a253d6a695429e6f9bef02e7cf67e198af319255"
+    },
+    {
+      "file": "experiments/runtime/models/lora.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "65d378a61db2b5cfd664845dcb411e899612d93d88cc0be4e526041c112c0d3b",
+      "packaged_sha256": "65d08f36d26b963a62f895657388acc3b6d0b00bbb482ad3bf362491e4f5cf93"
+    },
+    {
+      "file": "experiments/runtime/models/rsvd_init.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "44b9c32e5adf5dcc939dac154b5f2a7df8b9270ca0264a0f3a66519b988a83a1",
+      "packaged_sha256": "44b9c32e5adf5dcc939dac154b5f2a7df8b9270ca0264a0f3a66519b988a83a1"
+    },
+    {
+      "file": "experiments/runtime/models/riemannian_lora_layer.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "68bf6e19ecd99377715dfd50c14464101673544b49890911dfe32fe713d206a6",
+      "packaged_sha256": "68bf6e19ecd99377715dfd50c14464101673544b49890911dfe32fe713d206a6"
+    },
+    {
+      "file": "experiments/runtime/optimizers/riemannion_original.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "f566f08b713db53432de1c40d494842eda50ec780812e30de6d75b7ea41a7e0d",
+      "packaged_sha256": "f566f08b713db53432de1c40d494842eda50ec780812e30de6d75b7ea41a7e0d"
+    },
+    {
+      "file": "experiments/runtime/optimizers/lora_pro.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "ec41d18ac676101f91a31fdc6a6e5693004a82f8f7a9b11b48bc0c2683517890",
+      "packaged_sha256": "ec41d18ac676101f91a31fdc6a6e5693004a82f8f7a9b11b48bc0c2683517890"
+    },
+    {
+      "file": "experiments/runtime/optimizers/lora_adam.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "b891ed69c7c75bc207f8ce79fc0529b5c429124db42efbd3143eda298128dab7",
+      "packaged_sha256": "b891ed69c7c75bc207f8ce79fc0529b5c429124db42efbd3143eda298128dab7"
+    },
+    {
+      "file": "experiments/runtime/optimizers/sgd.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "0186c6e6a6b5e0ce0cf322b53774a96cc0b039261b0ee7b86027d6f7ab8ac3c5",
+      "packaged_sha256": "0186c6e6a6b5e0ce0cf322b53774a96cc0b039261b0ee7b86027d6f7ab8ac3c5"
+    },
+    {
+      "file": "experiments/runtime/optimizers/lora_muon.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "9e8acdea2f7ffd868f622cee8ce9ca656b84cd3130e7b549ecdaa3394849be1a",
+      "packaged_sha256": "9e8acdea2f7ffd868f622cee8ce9ca656b84cd3130e7b549ecdaa3394849be1a"
+    },
+    {
+      "file": "experiments/runtime/optimizers/lora_rite.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "15f25e60900f6496943f880379cb2ec100b75069579ea747a305f431863adef3",
+      "packaged_sha256": "15f25e60900f6496943f880379cb2ec100b75069579ea747a305f431863adef3"
+    },
+    {
+      "file": "experiments/runtime/optimizers/retractions.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "5226b14a2642e21edf37995751aed80602075a6f2f03b170a4b5cf3fbc73baf7",
+      "packaged_sha256": "5226b14a2642e21edf37995751aed80602075a6f2f03b170a4b5cf3fbc73baf7"
+    },
+    {
+      "file": "experiments/runtime/optimizers/__init__.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "7e2c9523f683cdee53efae377481ec42b7fbb96f739dc9454ef3d480c86ac6c5",
+      "packaged_sha256": "7e2c9523f683cdee53efae377481ec42b7fbb96f739dc9454ef3d480c86ac6c5"
+    },
+    {
+      "file": "experiments/runtime/optimizers/lora_muon_manifold.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "adeeb0cd684009812c8e19be0b39d0da6405e7fa8e7ee1fe9a2d179d097415ea",
+      "packaged_sha256": "adeeb0cd684009812c8e19be0b39d0da6405e7fa8e7ee1fe9a2d179d097415ea"
+    },
+    {
+      "file": "experiments/runtime/optimizers/factory.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "2948859292475433b8bd45eded74cec16532018e5e05df47a46200211573dec0",
+      "packaged_sha256": "2948859292475433b8bd45eded74cec16532018e5e05df47a46200211573dec0"
+    },
+    {
+      "file": "experiments/runtime/optimizers/utils.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "468166d10839bac8fd3edea9b13e96e7242c6a5764723170a5da621079c154f2",
+      "packaged_sha256": "d75e5e3a811d3f38ab5478482542c55ff15b0c8381e9e34064601ebc99f2de9d"
+    },
+    {
+      "file": "experiments/runtime/optimizers/riemannian_lora.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "c33f0dbd28c10c7ea3cf8d5e124c733c0e8e5a902ec05c7d051c96db434736a9",
+      "packaged_sha256": "c33f0dbd28c10c7ea3cf8d5e124c733c0e8e5a902ec05c7d051c96db434736a9"
+    },
+    {
+      "file": "experiments/runtime/optimizers/muon.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "7e995e48fefb0e2858994908763b897ed5ff0ea2820d61372e461514f70d4634",
+      "packaged_sha256": "7e995e48fefb0e2858994908763b897ed5ff0ea2820d61372e461514f70d4634"
+    },
+    {
+      "file": "experiments/runtime/optimizers/lora_tsd.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "3c5ff3a8048c345bbff5421b116c10aab4eac0e6bb8ccdccf241c5b4aa7be0f4",
+      "packaged_sha256": "3c5ff3a8048c345bbff5421b116c10aab4eac0e6bb8ccdccf241c5b4aa7be0f4"
+    },
+    {
+      "file": "experiments/runtime/optimizers/schedulers.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "ec8cee9059969a8d01a99070bcf83ca8c7b9b661fd83954533e14df833251444",
+      "packaged_sha256": "ec8cee9059969a8d01a99070bcf83ca8c7b9b661fd83954533e14df833251444"
+    },
+    {
+      "file": "experiments/runtime/run/__init__.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "f637b64582720b21f5b329cb0c304539cf6ff6f59b29e81515f697af8f47d613",
+      "packaged_sha256": "f637b64582720b21f5b329cb0c304539cf6ff6f59b29e81515f697af8f47d613"
+    },
+    {
+      "file": "experiments/runtime/run/train.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "38007e0312e974a48193533e70392162b8e309284532023a6b8b6c5b176f0bc4",
+      "packaged_sha256": "38007e0312e974a48193533e70392162b8e309284532023a6b8b6c5b176f0bc4"
+    },
+    {
+      "file": "experiments/runtime/run/checkpointing.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "9a43dcefe44996f2a189c521490f08e40495efaac8c8568f77b586413b1a13dd",
+      "packaged_sha256": "9a43dcefe44996f2a189c521490f08e40495efaac8c8568f77b586413b1a13dd"
+    },
+    {
+      "file": "experiments/runtime/data/__init__.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "28438be2e087b655103a90acecc585de9fbcb8eeb9f4a5876b4db43327745aa2",
+      "packaged_sha256": "28438be2e087b655103a90acecc585de9fbcb8eeb9f4a5876b4db43327745aa2"
+    },
+    {
+      "file": "experiments/runtime/data/data_common.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "7a5d73b27b8e971e14e4f97526e9c32afa97ad1b113f912e3c9bb581d00958c4",
+      "packaged_sha256": "7a5d73b27b8e971e14e4f97526e9c32afa97ad1b113f912e3c9bb581d00958c4"
+    },
+    {
+      "file": "experiments/runtime/data/qnli.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "384c848d1f5684a1fd60d291fd2ff61830efbe0ead14b471fd698795a3d3fd61",
+      "packaged_sha256": "384c848d1f5684a1fd60d291fd2ff61830efbe0ead14b471fd698795a3d3fd61"
+    },
+    {
+      "file": "experiments/runtime/data/multi_nli.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "871bb04b60f7e777eb12b74eda5f3c8e13b0b4bfd4292f1babb0ce2ebe6fca66",
+      "packaged_sha256": "871bb04b60f7e777eb12b74eda5f3c8e13b0b4bfd4292f1babb0ce2ebe6fca66"
+    },
+    {
+      "file": "experiments/runtime/data/siqa.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "9b3d68cefa020c5d6cd175a0551dbc401ebf0fbb61d7c994a348c0a1f6ac66a5",
+      "packaged_sha256": "9b3d68cefa020c5d6cd175a0551dbc401ebf0fbb61d7c994a348c0a1f6ac66a5"
+    },
+    {
+      "file": "experiments/runtime/data/boolq.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "bc259f1b1e3abec9468596502fd826be0e1158eb95d7f207e7851cd7f2c32e97",
+      "packaged_sha256": "bc259f1b1e3abec9468596502fd826be0e1158eb95d7f207e7851cd7f2c32e97"
+    },
+    {
+      "file": "experiments/runtime/data/base_eval.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "f25a5723e384b8bd34b8cbcc6128b4e229d6b1c2d4d952c9f3098b5863da5540",
+      "packaged_sha256": "f25a5723e384b8bd34b8cbcc6128b4e229d6b1c2d4d952c9f3098b5863da5540"
+    },
+    {
+      "file": "experiments/runtime/data/openbookqa.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "f6252b7a2b55c7d346662a74fc2a4aa49533af3129a3e020711581aca5b7a312",
+      "packaged_sha256": "f6252b7a2b55c7d346662a74fc2a4aa49533af3129a3e020711581aca5b7a312"
+    },
+    {
+      "file": "experiments/runtime/data/piqa.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/src",
+      "source_sha256": "1ac204fd7c7830e10f067f808d65f5aff3cba8e48fe31bf82e7522ab74cbcb8b",
+      "packaged_sha256": "1ac204fd7c7830e10f067f808d65f5aff3cba8e48fe31bf82e7522ab74cbcb8b"
+    },
+    {
+      "file": "experiments/retraction_runtime/determinism.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "a0f2fead1cdde9ba570ee21848b65f01c89f7056eec4d8280ea84c24638dc1e3",
+      "packaged_sha256": "a0f2fead1cdde9ba570ee21848b65f01c89f7056eec4d8280ea84c24638dc1e3"
+    },
+    {
+      "file": "experiments/retraction_runtime/args_parser.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "233b5c4525e2a116f5e316795cb264e7a44c6953fc572ce3e37895153648c696",
+      "packaged_sha256": "233b5c4525e2a116f5e316795cb264e7a44c6953fc572ce3e37895153648c696"
+    },
+    {
+      "file": "experiments/retraction_runtime/main.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "744b00c3aee8400464f9ae933a3fa3ff9e9afadc5ddb1ba5125c3380ef08babc",
+      "packaged_sha256": "f756a111d105baf9db9c492fbd4f966cd3d6769994ec963ee643bba8c60ffc71"
+    },
+    {
+      "file": "experiments/retraction_runtime/models/model_fabric.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "c07d98f6600044e46bb1257d2f505add3e557100a76e8883e625ccfbe6bdf8d5",
+      "packaged_sha256": "21b729c3c6ef71a3a202f592eaa2350d3d51f2b93a248cdccefc29dcd30411d8"
+    },
+    {
+      "file": "experiments/retraction_runtime/models/__init__.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "72172d69aff7c75da75ef6a3e26c6a1cdbdb09a3d40f3eb8d590a4f4aaa09364",
+      "packaged_sha256": "72172d69aff7c75da75ef6a3e26c6a1cdbdb09a3d40f3eb8d590a4f4aaa09364"
+    },
+    {
+      "file": "experiments/retraction_runtime/models/lora.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "220a21db3b28b239b0023eb320b2ca397b61cb9be5e4c4ef5ee06f20066d7056",
+      "packaged_sha256": "291d577bfa01cc3515d946286f2aaa6f771225a5d9f6c62ba496832d923d2858"
+    },
+    {
+      "file": "experiments/retraction_runtime/models/rsvd_init.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "229483a6f39f77f0ee3144e4cb33fbdb71590af98a8f99f1c59842d1d84833e0",
+      "packaged_sha256": "229483a6f39f77f0ee3144e4cb33fbdb71590af98a8f99f1c59842d1d84833e0"
+    },
+    {
+      "file": "experiments/retraction_runtime/models/riemannian_lora_layer.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "f8fdd1dc9a434dc22277695a307ea8d9a1b90d42ba994ead27d6896eb8f50960",
+      "packaged_sha256": "f8fdd1dc9a434dc22277695a307ea8d9a1b90d42ba994ead27d6896eb8f50960"
+    },
+    {
+      "file": "experiments/retraction_runtime/optimizers/riemannion_original.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "f566f08b713db53432de1c40d494842eda50ec780812e30de6d75b7ea41a7e0d",
+      "packaged_sha256": "f566f08b713db53432de1c40d494842eda50ec780812e30de6d75b7ea41a7e0d"
+    },
+    {
+      "file": "experiments/retraction_runtime/optimizers/retractions.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "5226b14a2642e21edf37995751aed80602075a6f2f03b170a4b5cf3fbc73baf7",
+      "packaged_sha256": "5226b14a2642e21edf37995751aed80602075a6f2f03b170a4b5cf3fbc73baf7"
+    },
+    {
+      "file": "experiments/retraction_runtime/optimizers/__init__.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "30ab6d669918d3ef64f60968e77972c983eacb64685ac710a3f85b7a0636eb16",
+      "packaged_sha256": "9d3bc459527fdee5b0b7a8a342abc79337c2cde0dad7184433a7e6e9409c9008"
+    },
+    {
+      "file": "experiments/retraction_runtime/optimizers/utils.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "7528f277cbcd3430a0d3e53b3acedc62cc40fe65be93b0d5d59c8b2b8195c576",
+      "packaged_sha256": "3922ced255e9137fea2b58336f66389c98e83d59e7130383e9b71f0dbb6db499"
+    },
+    {
+      "file": "experiments/retraction_runtime/optimizers/riemannian_lora.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "743625c9f594ef5e33fbcc561394c87b56995c49dd419b469fc62879b4410783",
+      "packaged_sha256": "743625c9f594ef5e33fbcc561394c87b56995c49dd419b469fc62879b4410783"
+    },
+    {
+      "file": "experiments/retraction_runtime/optimizers/optimizers_fabric.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "e32f55a851d1f5b54ea182047f0ab01dc1b5927bf0c57cdf4bbd57723dded15a",
+      "packaged_sha256": "3463af49f3cc0a7117b63d62dc047078dd56597f57399cd8b92a312bcecc5e7f"
+    },
+    {
+      "file": "experiments/retraction_runtime/optimizers/spectral_ball.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "dcce4d3a370ad254626d999d56600a26c9c0829b5a6418d80dc7c18f6e5db8dd",
+      "packaged_sha256": "dcce4d3a370ad254626d999d56600a26c9c0829b5a6418d80dc7c18f6e5db8dd"
+    },
+    {
+      "file": "experiments/retraction_runtime/optimizers/schedulers.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "ec8cee9059969a8d01a99070bcf83ca8c7b9b661fd83954533e14df833251444",
+      "packaged_sha256": "ec8cee9059969a8d01a99070bcf83ca8c7b9b661fd83954533e14df833251444"
+    },
+    {
+      "file": "experiments/retraction_runtime/data_pipelines/datasets_wrappers.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "156cd319dc9e85e86b53aa2d8b857e7a3babf0c5523a943b22f59c2315334ad7",
+      "packaged_sha256": "35146d089a0c54266665e95e92828432e91f03850782e9977b64cf8c6d014040"
+    },
+    {
+      "file": "experiments/retraction_runtime/data_pipelines/__init__.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "47f7a79cbb05e82586ac5d674e08c69ce46e2d95c251c0d851aad2384f631cd8",
+      "packaged_sha256": "22a219fd3f5eb75ba3cf8f5183e9ff593de22fd09dc365c1eafa5ca340e2cefb"
+    },
+    {
+      "file": "experiments/retraction_runtime/data_pipelines/data_common.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "f30e2b80aa9d4c8f5339e8ec7d18cd6952916d7e613ca27df6f8e17b9b613935",
+      "packaged_sha256": "f30e2b80aa9d4c8f5339e8ec7d18cd6952916d7e613ca27df6f8e17b9b613935"
+    },
+    {
+      "file": "experiments/retraction_runtime/data_pipelines/benchmark_splits.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "694ded6fd61e0ea79e71bd872c56d9531ba0de5efb0bdba954b52b90e7d27f5b",
+      "packaged_sha256": "5feebc12bbc8c5bc4cf97a744e697c2b4db24b807d0a6c248aa07e2576ed5080"
+    },
+    {
+      "file": "experiments/retraction_runtime/data_pipelines/boolq.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "81da3f19ed7dea2f742534f3b07b3ad59ab9a114e3c34fb7ae22c52c5fe271b5",
+      "packaged_sha256": "81da3f19ed7dea2f742534f3b07b3ad59ab9a114e3c34fb7ae22c52c5fe271b5"
+    },
+    {
+      "file": "experiments/retraction_runtime/data_pipelines/base_eval.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "8faa68fe2274af849beeb119c167628ebc642a971ecede910d2821c89f857373",
+      "packaged_sha256": "8faa68fe2274af849beeb119c167628ebc642a971ecede910d2821c89f857373"
+    },
+    {
+      "file": "experiments/retraction_runtime/data_pipelines/openbookqa.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "3580cfdd4acd9c8f67289c9211e920c21e333d8f288c0d75c28d50e74b559707",
+      "packaged_sha256": "3580cfdd4acd9c8f67289c9211e920c21e333d8f288c0d75c28d50e74b559707"
+    },
+    {
+      "file": "experiments/retraction_runtime/run/__init__.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "bb4b6fe783adefe732b8f02d046c7606e4581c3ead689b67f1bcfaaf4b1478c6",
+      "packaged_sha256": "bb4b6fe783adefe732b8f02d046c7606e4581c3ead689b67f1bcfaaf4b1478c6"
+    },
+    {
+      "file": "experiments/retraction_runtime/run/train.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "103b1a5b9f29e1dfd2874e3a37dfbdb015ccf50a0d006388cbf65ae4968f78c4",
+      "packaged_sha256": "42fcc9ce563eadf4ab9ee714a7a016bf8d9966c32576232007703563c79b71a5"
+    },
+    {
+      "file": "experiments/retraction_runtime/run/checkpointing.py",
+      "source_snapshot": "artifacts/boolq_obqa_retractions_20261029/deployment/private/src",
+      "source_sha256": "e0237a1e0a3b94b326463439cdd55f6ac7788f2b8f91ef7c89e7233bf89cd3a6",
+      "packaged_sha256": "e0237a1e0a3b94b326463439cdd55f6ac7788f2b8f91ef7c89e7233bf89cd3a6"
+    },
+    {
+      "file": "scripts/tangent_ablation/initialization.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "69553c154f8c5831b3568eb8bd9d19fd6f8e2ca9b067c16e6ca8d55ff93eabac",
+      "packaged_sha256": "5379070a1b8da55fef301040b7351ae3e861f301b8e20b3caaa0535d50225855"
+    },
+    {
+      "file": "scripts/tangent_ablation/train.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "c6b086bad9a328cd8ca03d5b1367efef9f0184fe205576f7df0e8caa530af70d",
+      "packaged_sha256": "ad945f10b353f20a28b1ffda74bb41a95b91f207cf56cdf2c364a33edd51d22a"
+    },
+    {
+      "file": "scripts/tangent_ablation/optimizer.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "9f5a0598cc8528b7038d824cc1cb45889823d90683dd923b82b28a92cf149515",
+      "packaged_sha256": "9f5a0598cc8528b7038d824cc1cb45889823d90683dd923b82b28a92cf149515"
+    },
+    {
+      "file": "scripts/tangent_ablation/data.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "45d8113e5a9f3c23ceeaadae013493ba74139f1dd093b8c0f59910d60eeccded",
+      "packaged_sha256": "45d8113e5a9f3c23ceeaadae013493ba74139f1dd093b8c0f59910d60eeccded"
+    },
+    {
+      "file": "scripts/step_speed/benchmark.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "8ef7f4c18e6653244b177da9ad58dc1d99e5f42d926f9ada6a3a5fe618d03784",
+      "packaged_sha256": "5ad6f7f78442c789d20a7921a5d07aeacee6b5e0eff5b479e6991e5c53ae30fe"
+    },
+    {
+      "file": "scripts/step_speed/model_storage.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "edd7c4cd8285eb07da3bb8812c32f37d2ae397765b97dca650ed5428aa2a8e4b",
+      "packaged_sha256": "5785a8852455d1adadeb42e5ec2e52bc2ed72b8f4ab47c7978571a6cb8032b5d"
+    },
+    {
+      "file": "scripts/generation/structured_data.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "cc9d31fd9daeb5a637716dc840bfb03fdf43b2078bd97bf0897dfcc94534dad1",
+      "packaged_sha256": "cc9d31fd9daeb5a637716dc840bfb03fdf43b2078bd97bf0897dfcc94534dad1"
+    },
+    {
+      "file": "scripts/generation/optimizer_presets.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "f079622b3bf82301de2b1eb66e4853148b021b47ce31fe195564e6507de22a91",
+      "packaged_sha256": "f079622b3bf82301de2b1eb66e4853148b021b47ce31fe195564e6507de22a91"
+    },
+    {
+      "file": "scripts/generation/train_generation.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "747cd00fc8ff95952225b52e13f9edda89b636711c473f889fb2adfe0c6623e5",
+      "packaged_sha256": "7019428620c768bb15ab007dfaad19220dad3353344cee678d3575299df18953"
+    },
+    {
+      "file": "scripts/generation/generation_data.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "9a4a468abf01d7d10e402f26dc2a0d6a2fe8cab03c5b5818fe8283ca2b224bbc",
+      "packaged_sha256": "9a4a468abf01d7d10e402f26dc2a0d6a2fe8cab03c5b5818fe8283ca2b224bbc"
+    },
+    {
+      "file": "scripts/generation/generation_eval.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "89737c3989bdabe903c3914a62465defdc0a8b6d8ffdb31af21b61733d3915b3",
+      "packaged_sha256": "89737c3989bdabe903c3914a62465defdc0a8b6d8ffdb31af21b61733d3915b3"
+    },
+    {
+      "file": "scripts/generation/disk_guard.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "43528743b427a5fe2c80e0e0b27995839c38a87c865f1fec4dc83d3ee1487d45",
+      "packaged_sha256": "9d7357b57ba1cd32515a33dbe4f4c6f471703243edc8fd2b02439f30484c2f18"
+    },
+    {
+      "file": "scripts/step_speed/tsd/lora_tsd_efficient.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "27fac7ea1282da006c403c7395763ebc50c5dc6945713cd8d7ca752a72aef405",
+      "packaged_sha256": "27fac7ea1282da006c403c7395763ebc50c5dc6945713cd8d7ca752a72aef405"
+    },
+    {
+      "file": "scripts/step_speed/tsd/__init__.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "packaged_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "scripts/step_speed/tsd/utils.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "468166d10839bac8fd3edea9b13e96e7242c6a5764723170a5da621079c154f2",
+      "packaged_sha256": "d75e5e3a811d3f38ab5478482542c55ff15b0c8381e9e34064601ebc99f2de9d"
+    },
+    {
+      "file": "scripts/step_speed/tsd/lora_tsd.py",
+      "source_snapshot": "artifacts/tangent_tau3_1b_cloudru_20261029/deployment/scripts",
+      "source_sha256": "2320de8109dc04caa3f24cbb424e8a700641375da25fa281327960d15ea40604",
+      "packaged_sha256": "2320de8109dc04caa3f24cbb424e8a700641375da25fa281327960d15ea40604"
+    }
+  ]
+}

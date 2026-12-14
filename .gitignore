@@ -38,3 +38,7 @@ logs/
 .cache/
 huggingface/
 
+
+# Small archived paper measurements are versioned.
+!experiments/results/
+!experiments/results/*.csv

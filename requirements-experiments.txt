@@ -1,0 +1,8 @@
+# Python 3.11. Install a CUDA-compatible torch wheel on GPU hosts.
+torch==2.8.0
+transformers==4.57.3
+peft==0.17.1
+datasets==2.19.1
+sacrebleu==2.5.1
+numpy>=1.26
+matplotlib>=3.8

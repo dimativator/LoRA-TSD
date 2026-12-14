@@ -1,0 +1,40 @@
+{
+  "boolq": {
+    "repo": "google/boolq",
+    "config": "default",
+    "revision": "d89fc6ef4da46f056176dcf941ba670524ab1c87",
+    "splits": {
+      "train": [
+        {
+          "filename": "default/train/0000.parquet",
+          "bytes": 3685146
+        }
+      ],
+      "validation": [
+        {
+          "filename": "default/validation/0000.parquet",
+          "bytes": 1257630
+        }
+      ]
+    }
+  },
+  "obqa": {
+    "repo": "allenai/openbookqa",
+    "config": "main",
+    "revision": "ff32d06f3b17a43c2042765b39a22ba55a0d41f9",
+    "splits": {
+      "train": [
+        {
+          "filename": "main/train/0000.parquet",
+          "bytes": 495845
+        }
+      ],
+      "validation": [
+        {
+          "filename": "main/validation/0000.parquet",
+          "bytes": 58233
+        }
+      ]
+    }
+  }
+}

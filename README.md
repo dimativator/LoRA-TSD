@@ -12,6 +12,12 @@ and the scripts needed to reproduce the main experiments and ablations. Models
 and datasets are loaded from Hugging Face. Results are written to local JSON
 files, and the code does not use external experiment logging.
 
+## Additional paper experiments
+
+Code, launch commands and archived measurements for step/retraction
+timing, WebNLG/ViGGO generation, tangent-space ablation and retraction ablation
+are in [experiments/README.md](experiments/README.md).
+
 ## Environment
 
 The experiments were run with the `lora_llama` Conda environment. Its relevant

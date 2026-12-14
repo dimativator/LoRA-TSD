@@ -1,0 +1,4 @@
+m,n,layer,factor_ms,svd_ms
+4096,4096,q_proj,0.434,1.025
+1024,4096,k_v_proj,0.434,0.911
+14336,4096,gate_up_proj,0.431,1.215
